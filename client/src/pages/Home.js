@@ -30,7 +30,7 @@ const Home = () => {
               transition={{ delay: 0.4, duration: 0.5 }}
               className="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 mb-10"
             >
-              Software Engineer
+              DevOps Engineer
             </motion.h2>
             
             <motion.p
@@ -39,7 +39,7 @@ const Home = () => {
               transition={{ delay: 0.6, duration: 0.5 }}
               className="text-lg text-gray-600 dark:text-gray-400 mb-10 max-w-2xl"
             >
-            Software Engineer with overall 5 years of experience in developing scalable web applications and microservices across cloud-native and on-prem environments. Proficient in building responsive front-end interfaces using React,Angular, HTML5, CSS3,WebFlow,GSAP and JavaScript,TypeScript and designing robust back-end systems with Java, Spring Boot, Node.js, and RESTful APIs. Skilled in cloud deployment using AWS (EC2, Lambda, Elastic Beanstalk, IAM) and experienced with Adobe Experience Manager (AEM) for enterprise content management. Strong foundation in MongoDB and MySQL, with expertise in Agile, CI/CD pipelines, TDD, and version control. Passionate about writing clean, maintainable code and contributing to high-performance development teams.
+            Devops Engineer with 5+ years of experience building and optimizing cloud infrastructure within the software development and global logistics sectors. Expertise includes designing scalable AWS environments using Terraform and managing Kubernetes clusters on EKS to support data-intensive applications. Developed automated CI/CD pipelines utilizing GitHub Actions and Jenkins to accelerate software delivery cycles for multifamily analytics and container lifecycle management platforms. Implemented comprehensive monitoring and logging solutions with Prometheus, Grafana, and the ELK stack to maintain high system availability and rapid issue resolution. Configured secure networking architectures through VPC design, security groups, and load balancers while utilizing IAM policies and Secrets Manager to protect sensitive financial and shipment data. Managed high-traffic PostgreSQL databases on RDS while automating routine maintenance and backups with Python scripts. Optimized cloud expenditures by implementing AWS Spot Instances for non-critical workloads, significantly reducing operational costs. Standardized server configurations with Ansible and improved environment consistency through Docker containerization. These initiatives delivered reliable, high-performance platforms capable of handling global supply chain visibility and real-time market data processing for diverse stakeholders.
             </motion.p>
             
             <motion.div

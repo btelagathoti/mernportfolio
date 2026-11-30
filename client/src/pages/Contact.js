@@ -7,8 +7,8 @@ const Contact = () => {
     {
       icon: <FaEnvelope className="h-6 w-6" />,
       label: 'Email',
-      value: 'babuji789.t@gmail.com',
-      link: 'mailto:babuji789.t@gmail.com'
+      value: 'telagathoti789.t@gmail.com',
+      link: 'mailto:telagathoti789.t@gmail.com'
     },
     {
       icon: <FaGithub className="h-6 w-6" />,
